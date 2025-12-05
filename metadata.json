@@ -1,0 +1,5 @@
+{
+  "name": "NeuroChat AI",
+  "description": "A modern, responsive AI chat interface capable of streaming responses from an Azion Edge backend using OpenAI-compatible API schemas.",
+  "requestFramePermissions": []
+}
